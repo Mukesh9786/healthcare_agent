@@ -1,0 +1,38 @@
+
+[
+    {
+        "id": 1,
+        "name": "Dr. Alice Smith",
+        "education": "MD, PhD",
+        "specialisation": "Cardiology",
+        "experience_years": 15
+    },
+    {
+        "id": 2,
+        "name": "Dr. Bob Johnson",
+        "education": "MD",
+        "specialisation": "Neurology",
+        "experience_years": 10
+    },
+    {
+        "id": 3,
+        "name": "Dr. Carol Williams",
+        "education": "DO",
+        "specialisation": "Pediatrics",
+        "experience_years": 8
+    },
+    {
+        "id": 4,
+        "name": "Dr. David Brown",
+        "education": "MD",
+        "specialisation": "Dermatology",
+        "experience_years": 12
+    },
+    {
+        "id": 5,
+        "name": "Dr. Eve Jones",
+        "education": "MD",
+        "specialisation": "Orthopedics",
+        "experience_years": 7
+    }
+]
